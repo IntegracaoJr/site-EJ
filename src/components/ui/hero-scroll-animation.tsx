@@ -2,15 +2,9 @@
 
 import { useScroll, useTransform, motion, type MotionValue } from 'motion/react';
 import React, { useRef, forwardRef } from 'react';
-import heroCampus from '@/assets/hero-campus.jpg';
-import heroAbstract from '@/assets/hero-abstract.jpg';
+import heroAbstract from '@/assets/site/hero-abstract.jpg';
 import { InfiniteGrid } from '@/components/ui/the-infinite-grid';
-import projectWeb from '@/assets/project-web.jpg';
-import projectConsulting from '@/assets/project-consulting.jpg';
-import exuberante from '@/assets/exuberante.jpeg';
-import lojaGataMineira from '@/assets/lojaGataMineira.jpeg';
-import geralEJ from '@/assets/geralEJ.jpeg';
-import pessoalEJ from '@/assets/pessoalEJ.png';
+import pessoalEJ from '@/assets/site/pessoalEJ.png';
 
 interface SectionProps {
   scrollYProgress: MotionValue<number>;

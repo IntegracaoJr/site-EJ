@@ -1,36 +1,4 @@
-
-interface Edital{
-  "semestre": string,
-  "descricao": string,
-  "link": string,
-  "status": string
-  "tipo": string
-}
-
-const editais:Edital[] = [
-  {
-    "semestre": "2026/1",
-    "descricao": "Consulte o edital do processo seletivo anterior da EJ PUC Minas Barreiro.",
-    "link": "https://drive.google.com/file/d/12-SCCpQ9NzM__BGsQnpJx7jw2UBGzyPA/view?usp=sharing",
-    "status": "fechado",
-    "tipo" : "edital"
-  },
-  {
-    "semestre": "2026/2",
-    "descricao": "Confira o edital, os requisitos e todas as informações para participar do processo seletivo da EJ PUC Minas Barreiro.",
-    "link": "https://drive.google.com/file/d/12-SCCpQ9NzM__BGsQnpJx7jw2UBGzyPA/view?usp=sharing",
-    "status": "fechado",
-    "tipo" : "edital"
-  },
-  {
-    "semestre": "2026/2",
-    "descricao": "Processo simplificado. Acesse o formulário de inscrição e candita-se na EJ da PUC Minas Barreiro",
-    "link": "https://forms.gle/LjRK6TJDmmahsAj68",
-    "status": "aberto",
-    "tipo" : "formulario"
-  }
-
-]
+import { type Edital , editais } from "../data/editais";
 
 function SelectionProcessSection(){
 
@@ -81,18 +49,21 @@ function SelectionProcessSection(){
                     </p>
                   </div>
 
-                  {/* Botão alinhado com os demais */}
-                  <div className="flex flex-col sm:flex-row gap-3 mt-auto pt-8">
-                    <a
-                      href={edital.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="gradient-cta flex-1 px-6 py-3 rounded-xl text-accent-foreground font-bold text-center hover:opacity-90 transition-opacity"
-                    >
-                      Ver {edital.tipo}
-                    </a>
+                  {edital.link &&
+                    <div className="flex flex-col sm:flex-row gap-3 mt-auto pt-8">
+                      <a
+                        href={edital.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="gradient-cta flex-1 px-6 py-3 rounded-xl text-accent-foreground font-bold text-center hover:opacity-90 transition-opacity"
+                      >
+                        Ver {edital.tipo}
+                      </a>
 
-                  </div>
+                    </div>
+                  }
+                  {/* Botão alinhado com os demais */}
+                  
                 </div>
               )
             })
