@@ -37,11 +37,11 @@ export const sectors = [
       }
     ],
     members: [
+      { name: "Melissa Vitor da Silva", curso: "SI", role: "Gerente de Projetos", link: "https://linkedin.com/in/melissavitor", avatar: getAvatar('melissa.jpeg') },
       { name: "Gabriela Marques dos Santos Nascimento", curso: "SI", role: "Auxiliar de Projetos", link: "https://linkedin.com/in/gabriela-marques-663a27209", avatar: getAvatar('gabriela.jpeg') },
       { name: "Leonardo Mendes Jorge Soares", curso: "ADS", role: "Auxiliar de Projetos", link: "https://www.linkedin.com/in/leonardo-mendes-jorge-soares-81899b39a", avatar: getAvatar('leonardo.jpeg') },
       { name: "Marcus Vinicius Andrade", curso: "ADS", role: "Auxiliar de Projetos", link: "https://linkedin.com/in/marcus-vacosta", avatar: getAvatar('marcus.jpeg') },
       { name: "Matheus Lucas Gonçalves de Carvalho Oliveira", curso: "ADS", role: "Auxiliar de Projetos", link: "https://linkedin.com/in/matheus-l-oliveira", avatar: getAvatar('matheus.jpeg') },
-      { name: "Melissa Vitor da Silva", curso: "SI", role: "Auxiliar de Projetos", link: "https://linkedin.com/in/melissavitor", avatar: getAvatar('melissa.jpeg') },
       { name: "Yallison Régis Mercês", curso: "ADS", role: "Auxiliar de Projetos", link: "https://linkedin.com/in/yallison", avatar: getAvatar('yallison.jpeg') },
       { name: "Thales Cauã Martins Antunes ", curso: "ADS", role: "Auxiliar de Projetos", link: "https://linkedin.com/in/thales-martins-996652364", avatar: getAvatar('thales.jpeg') },
       { name: "Daniel Luk Kardei Martins", curso: "ADS", role: "Auxiliar de Projetos", link: "https://linkedin.com/in/daniel-martins-a711ba2a7/", avatar: getAvatar('daniel.jpeg') },
