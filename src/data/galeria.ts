@@ -1,27 +1,46 @@
+
+const path = 'src/assets/fotos/';
+
 export const slides = [
   {
-    image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1080',
-    description: 'Reunião semanal de alinhamento entre os times de projetos e gestão.',
-    date: '12 Mar 2025',
+    imagem: `${path}noite_jogos.png`,
+    descricao: 'Noite de integração e despedida de alguns membros',
+    data: '29 Set 2026',
   },
   {
-    image: 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1080',
-    description: 'Membros revisando entregáveis do cliente antes da apresentação final.',
-    date: '28 Mar 2025',
+    imagem: `${path}boas_vindas.jpg`,
+    descricao: 'Noite de integração e despedida de alguns membros',
+    data: '29 Set 2026',
   },
   {
-    image: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1080',
-    description: 'Confraternização após o fechamento de mais um projeto de sucesso.',
-    date: '05 Abr 2025',
+    imagem: `${path}reuniao_blogdelirios.png`,
+    descricao: 'Reunião com a Cliente Valeria, dona do BlogDelirios, para fechamento de contrato e prestação de consultoria na construção de seu blog',
+    data: '22 Set 2026',
   },
   {
-    image: 'https://images.unsplash.com/photo-1517048676732-d65bc937f952?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1080',
-    description: 'Workshop interno de capacitação em metodologias ágeis.',
-    date: '19 Abr 2025',
+    imagem: `${path}reuniao_gata_mineira.png`,
+    descricao: 'Renovação de contrato entre a Gata Mineira e a Integração Junior',
+    data: '2 Out 2026',
   },
   {
-    image: 'https://images.unsplash.com/photo-1531545514256-b1400bc00f31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1080',
-    description: 'Sprint de design com o time de novos projetos estratégicos.',
-    date: '02 Mai 2025',
+    imagem: `${path}rapport.png`,
+    descricao: 'Treinamento interno sobre a técnica rapport',
+    data: '14 Out 2026',
   },
+  {
+    imagem: `${path}Treinamento_compliance.jpg`,
+    descricao: 'Treinamento interno sobre compliance e ética',
+    data: '4 Nov 2026',
+  },
+  {
+    imagem: `${path}Reuniao_novos_membros.jpg`,
+    descricao: 'Confraternização e reunião de novos membros.',
+    data: '18 Nov 2026',
+  },
+  {
+    imagem: `${path}dinamica.png`,
+    descricao: 'Dinamica de aprimoramento da oratória e na eliminação de ruídos na comunicação',
+    data: '25 Nov 2026',
+  },
+  
 ]

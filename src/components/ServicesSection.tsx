@@ -15,7 +15,7 @@ function LinkedInIcon() {
 
 const ServicesSection = () => {
   return (
-    <section id="servicos" className="py-24 bg-secondary">
+    <section id="servicos" className="py-14 bg-secondary">
       <div className="max-w-6xl mx-auto px-4">
 
         {/* Cabeçalho principal */}
