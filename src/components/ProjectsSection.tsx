@@ -5,7 +5,7 @@ import { projects } from '@/data/projetos';
 
 const ProjectsSection = () => {
   return (
-    <section id="projetos" className="py-24 bg-secondary">
+    <section id="projetos" className="py-10 bg-secondary">
       <div className="max-w-6xl mx-auto px-4">
         <div className="text-center mb-16">
           <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Portfólio</p>
