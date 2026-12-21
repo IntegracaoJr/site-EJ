@@ -50,5 +50,15 @@ export const slides = [
     descricao: 'Dinamica de aprimoramento da oratória e na eliminação de ruídos na comunicação',
     data: '25 Nov 2026',
   },
+  {
+    imagem: getFoto('rede_lave_visita_tecnica.png'),
+    descricao: 'Registro de uma das visitas tecnicas que a Integração Junior realizou com a cliente Rede Lave.',
+    data: '19 Dez 2026',
+  },
+  {
+    imagem: getFoto('rede_lave_natal.png'),
+    descricao: 'Presente de natal entregue pela Integração Júnior a cliente Rede Lave.',
+    data: '19 Dez 2026',
+  },
   
 ]
