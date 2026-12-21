@@ -18,8 +18,8 @@ export const sectors = [
     ],
     members: [
       { name: "Noemi Santos de Oliveira", curso: "ADS", role: "Presidente", link: "https://linkedin.com/in/noemi-santoss", avatar: getAvatar('noemi.jpeg') },
-      { name: "Renato Pereira Rodrigues Júnior", curso: "Administração", role: "Vice Presidente", link: "https://linkedin.com/in/renato-junior-aa383a227", avatar: getAvatar('renato.jpeg') },
-      { name: "Guilherme Vinicius Valbonetti Andrade Silva", curso: "ADS", role: "Secretário Executivo", link: "https://linkedin.com/in/guilherme-vinicius-valbonetti", avatar: getAvatar('guilherme.jpeg') },
+      { name: "Guilherme Vinicius Valbonetti Andrade Silva", curso: "ADS", role: "Vice Presidente", link: "https://linkedin.com/in/guilherme-vinicius-valbonetti", avatar: getAvatar('guilherme.jpeg') },
+      { name: "Renato Pereira Rodrigues Júnior", curso: "Administração", role: "Conselheiro", link: "https://linkedin.com/in/renato-junior-aa383a227", avatar: getAvatar('renato.jpeg') },
     ]
   },
   {
@@ -105,7 +105,6 @@ export const sectors = [
       }
     ],
     members: [
-      { name: "Maria Eduarda Cota França", curso: "Administração", role: "Assistente Administrativo", link: "https://linkedin.com/in/maria-eduarda-5a5657388", avatar: getAvatar('mariaE.jpeg') },
       { name: "Victor Hugo Soares Costa", curso: "ADS", role: "Assistente Administrativo", link: "https://www.linkedin.com/in/victor-hugo-7792b6379/", avatar: getAvatar('victor.jpeg') }
     ]
   }
